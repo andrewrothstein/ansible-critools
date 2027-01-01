@@ -23,6 +23,7 @@ dl_crictl() {
     local ver=$1
     local app="crictl"
     dl $app $ver darwin amd64
+    dl $app $ver darwin arm64
     dl $app $ver linux 386
     dl $app $ver linux amd64
     dl $app $ver linux arm64
@@ -37,6 +38,7 @@ dl_critest() {
     local ver=$1
     local app="critest"
     dl $app $ver darwin amd64
+    dl $app $ver darwin arm64
     dl $app $ver linux 386
     dl $app $ver linux amd64
     dl $app $ver linux arm64
@@ -53,4 +55,4 @@ dl_ver() {
     dl_critest $ver
 }
 
-dl_ver ${1:-1.32.0}
+dl_ver ${1:-1.38.0}

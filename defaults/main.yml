@@ -1,7 +1,7 @@
 ---
 # defaults file for critools
 critools_mirror: https://github.com/kubernetes-sigs/cri-tools/releases/download
-critools_ver: 1.32.0
+critools_ver: 1.38.0
 critools_arch_map:
   386: 386
   aarch64: arm64
@@ -343,3 +343,225 @@ critools_checksums:
       windows-386: sha256:93d8f8ba8c3fc3dc402e0fc85e6bc5a51725aa02785b9f7b8237e1336cd2ed91
       # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.32.0/critest-v1.32.0-windows-amd64.tar.gz.sha256
       windows-amd64: sha256:6c752211930dd68553152044c02a349d84e66d8163d83fa408370669782bb445
+  '1.33.0':
+    crictl:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:f040354199f9b4b600717938bb8b6d611ca2f336372948b5bc7acc613fa0d157
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:de0b5f8e2b47d48e04f8ded5f498788a5ec5bfc45750784ee818cd4c7d0e965f
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-linux-386.tar.gz
+      linux-386: sha256:b409aa2c1503c5f326c3bc180391c4b9f6a26deeb48cc633fbf11e5c6d242c20
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-linux-amd64.tar.gz
+      linux-amd64: sha256:8307399e714626e69d1213a4cd18c8dec3d0201ecdac009b1802115df8973f0f
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-linux-arm64.tar.gz
+      linux-arm64: sha256:e1f34918d77d5b4be85d48f5d713ca617698a371b049ea1486000a5e86ab1ff3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-linux-mips64le.tar.gz
+      linux-mips64le: sha256:982b099ab4201c85b2fb0c3c41782f4b64a25c5c0759ab31142241f2ce18a2c2
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-linux-ppc64le.tar.gz
+      linux-ppc64le: sha256:4224acfef4d1deba2ba456b7d93fa98feb0a96063ef66024375294f1de2b064f
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-linux-s390x.tar.gz
+      linux-s390x: sha256:9ea21e51d5a7913fec3e1eca8840bbb39fed07dcf312cba1e1c1f524c96b4a09
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-windows-386.tar.gz
+      windows-386: sha256:1174d870d9b36b4369c6fb8d88580cd4aeb867484c374a104a75af3b21bf3679
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/crictl-v1.33.0-windows-amd64.tar.gz
+      windows-amd64: sha256:a636ef20b911beea0aea6051d764998912b09cec0e5ba5550ba06bea21a8abd8
+    critest:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:4945f54b256e7f0b56997b5c29fa2792c54cb2ec76a1cdca60c61dd0240133db
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:937866dc9a58b64aafba7676792d837740975f76c3152d97a7591569efa915e8
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-linux-386.tar.gz
+      linux-386: sha256:fc351ba0f6c100869659055c5f011cead579db513bfe30e0dd3590940fb2d9b5
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-linux-amd64.tar.gz
+      linux-amd64: sha256:31baec20eda89276b3466ec24cfdfc54258baf27651997db7b5d4205f60ea61b
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-linux-arm64.tar.gz
+      linux-arm64: sha256:7bcd9e9e2ee6ad5eff3b1e66ee7c1b91c0f9cf8e0a6fe5803268cf4c81df6336
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-windows-386.tar.gz
+      windows-386: sha256:d955ba72ad09e104082d865c4da699adb247440aac796983fef4f7a264ca61ef
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.33.0/critest-v1.33.0-windows-amd64.tar.gz
+      windows-amd64: sha256:0fb6783d80d081d81d8c6fab2b693881fbf6b51c4ea22e580d5804295f52ba94
+  '1.34.0':
+    crictl:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:d16dd7b90f3c8274913e6ee08ec1f1280752fdde02e1e6fb5d6b53bf4d269538
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:f6c9531283c38ad80d5628b8e33e8663b7db61f2b7a7a4fc58d6814d6aa5e3c7
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-linux-386.tar.gz
+      linux-386: sha256:c23bfde951078408fa41ba62bc57ffd07dcef7ec450101f85d9bc0b8fffb5f51
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-linux-amd64.tar.gz
+      linux-amd64: sha256:a8ff2a3edb37a98daf3aba7c3b284fe0aa5bff24166d896ab9ef64c8913c9f51
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-linux-arm64.tar.gz
+      linux-arm64: sha256:c31d252e203df5f4cf37f314bd3092eb79087e791631c1e607087c74b6d0423f
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-linux-mips64le.tar.gz
+      linux-mips64le: sha256:84a1c87c270dea0530fa36466f7ec026dcd959cece2c528f6ee08252755515ab
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-linux-ppc64le.tar.gz
+      linux-ppc64le: sha256:1da50181f2f6f6f6332b9dbc7d7cc020457ccd542620167953c0e288535acc93
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-linux-s390x.tar.gz
+      linux-s390x: sha256:0559a3bb95f84dd12eaca6111198776bd653802903fc840e087747cee891ec9a
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-windows-386.tar.gz
+      windows-386: sha256:a8c0de6baab14b9c499d04f9db55616debcd9e538ae6242e05fb655b9daa2aac
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/crictl-v1.34.0-windows-amd64.tar.gz
+      windows-amd64: sha256:8f1587b28a6b40dd5f5f28e7a867507330bf3ed7cd575b03fb63a1647b7499ce
+    critest:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:2914b512621b08283b2c0ce420e110e3577950119c3ace89d4e964e43f257b1e
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:4b0e29178edeaae9835f9b85aa52579f21691696fb8ea622d28d098df501ed69
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-linux-386.tar.gz
+      linux-386: sha256:d4d56027618ec338d0ea286956f81924fe5d1bd2d319ee9590d304af6e689ee3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-linux-amd64.tar.gz
+      linux-amd64: sha256:2e4862d758293cbd83219c561711b5883b3f77d1ef0e31699e5bd811edc1e48b
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-linux-arm64.tar.gz
+      linux-arm64: sha256:06bc7e3844bcf7ea5f87c8f8fa7aa654c7467da45198b9f8490916dfca351b4d
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-windows-386.tar.gz
+      windows-386: sha256:85df956df019e04fbc305b6851d94a34d9565cf0e3ed82b4c25f4223022b505c
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.34.0/critest-v1.34.0-windows-amd64.tar.gz
+      windows-amd64: sha256:265764cf238ad078d4ac9cf6add0667dfaef955d38f3ec8d735a28de3c758fa6
+  '1.35.0':
+    crictl:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:f9154dc28163b51a497d98c14ae1702f6ff3146128ad73adc85d8bbf0b6e0b04
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:3783df02a32c1ae6b12dd0f243276a35fa3aa3bfa76d1ad1a7e618ea480d5d46
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-linux-386.tar.gz
+      linux-386: sha256:b1ce83ebac97181b8000607f51383e044dcf72afa9cecdf16d50068d7efdd11c
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-linux-amd64.tar.gz
+      linux-amd64: sha256:2e141e5b22cb189c40365a11807d69b76b9b3caced89fac2f4ec879408ce2177
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-linux-arm64.tar.gz
+      linux-arm64: sha256:519071de89b64c43e2a1661bb5489c6c3fd5e9e5fcef75e50e542b0c891f1118
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-linux-mips64le.tar.gz
+      linux-mips64le: sha256:72ff49f5e36e61375930ecf053af7c23b2ba3a263b6e648afaac512822b2c03b
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-linux-ppc64le.tar.gz
+      linux-ppc64le: sha256:786522b14d684604c8b435312a310972bc1b460cddb1bb216a298098cd86b22e
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-linux-s390x.tar.gz
+      linux-s390x: sha256:b62b8774a8994b41ec3fa7fce09c1afbd121ffaec1d7446924a8e2e28da55a3a
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-windows-386.tar.gz
+      windows-386: sha256:a7e3bd601fc6ef01cc03a5e50acb18e5ae688bfe8009d6ffb19d7decd61a1a96
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/crictl-v1.35.0-windows-amd64.tar.gz
+      windows-amd64: sha256:a5329ebc16378ae1d2935414077695579d76617aaf936a9d8c8ed086951313f3
+    critest:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:4d54aa82b69e602a24dc7a51ba82de07a1dae4e973cd2478d6211b9ba3446ab8
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:b6d834021e08207e911a26f0f543e048fe38a63f5cf615ce51dd02e93d980372
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-linux-386.tar.gz
+      linux-386: sha256:74857cf472c7ca2786e1c02ac1777311a248b108a01765933d719a2980c856d9
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-linux-amd64.tar.gz
+      linux-amd64: sha256:2c27319562246d784f288e98e89a0c3e7a3c6a4b8877d24fe9aad50199fafd7f
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-linux-arm64.tar.gz
+      linux-arm64: sha256:945ed072c9ac5539fdf56c03160c6d4ac624d5f8e570c5f3d2453f60af646781
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-windows-386.tar.gz
+      windows-386: sha256:eaeb6cf6da0b4572d17eea2aadcf1dab33ad19dc30faa76ff2451dc0b44d5384
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.35.0/critest-v1.35.0-windows-amd64.tar.gz
+      windows-amd64: sha256:ac8d5fe1a7e8df9b7ce12c032acff683ee4cc7de337e510420c3729f97095598
+  '1.36.0':
+    crictl:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:a2814187df38b16a58e059cdf318d9be608d7bebd8549c51c8e074c771194a93
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:f52c7942ece0b4d411b526d786a4db802f320a836dab9c950c89b08c35cf8e75
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-linux-386.tar.gz
+      linux-386: sha256:557832353ba76caec3fb85171b28462c7681f22e492fab4874d9b0ce7ba7898a
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-linux-amd64.tar.gz
+      linux-amd64: sha256:83855e114566a8a8c44c548d515670f51de3a5e1da8b2effb59870e2f10c25a3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-linux-arm64.tar.gz
+      linux-arm64: sha256:68328594ccf780a80ae2b092d9f6ce484eec7cf540c275242e8fd954bfd95332
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-linux-mips64le.tar.gz
+      linux-mips64le: sha256:bab88c597b05b70a97696a3288c3b7499b64b73a175bf396365518aadd7bb3b6
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-linux-ppc64le.tar.gz
+      linux-ppc64le: sha256:43c696ef906f072f4733203809a0c9a5ec0902422ecbfa18bba92248ff1d3f20
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-linux-s390x.tar.gz
+      linux-s390x: sha256:577e6c37e966a589c49215848496e5efa64492bf53d01fc7f65ed747b3e68e77
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-windows-386.tar.gz
+      windows-386: sha256:98c2bba226ec806c0cb1c700a4c15b3bd90a2caf62e7278aa11f5b37d2ce7c02
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/crictl-v1.36.0-windows-amd64.tar.gz
+      windows-amd64: sha256:73ef455b8a5a1e43f19372eba0ec40455e4abde3b9441a21db32c2a3172fb7ea
+    critest:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:c9c68d2d9acd930203eafc79bfe286e0e792d1fd9bbcec71656d94014b39bb34
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:7193d58abebc6fade4acf90140390e3d7aa5256115513b2ff2bbb72be4732574
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-linux-386.tar.gz
+      linux-386: sha256:af4ecaba860d357dc3001ae0eaace955df3ece4d9555c2161409d0620d6536e2
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-linux-amd64.tar.gz
+      linux-amd64: sha256:445038a6587dee041aefe1d92699772da814992f65fb81a0859bb4bd4b22f5f8
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-linux-arm64.tar.gz
+      linux-arm64: sha256:4f461269dc23fe77182ab69ddf756c1926d8a4c61734904c2cb0f1922fbdbf7b
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-windows-386.tar.gz
+      windows-386: sha256:c18013efa12271faf6bafe274d6bb7cb216d7e170194f551ee4c604c5dcd29a2
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.36.0/critest-v1.36.0-windows-amd64.tar.gz
+      windows-amd64: sha256:2b615d3090ee4c10feb9ae82719f7efdf9a7daced107d4a8e0d22a63503e2098
+  '1.37.0':
+    crictl:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:e274e10f7eba3df294869289bd13966918382252297c9665e61eb83a69786ed2
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:cd691c0f5374f4547cf812c8d88eb0e7bb4ea63551c02e5dcbf3684bc64c9804
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-386.tar.gz
+      linux-386: sha256:1c6a8957dfd1d20faf26077ad116e1fd728baad4ff7e831f05a742dcaaee69e3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-amd64.tar.gz
+      linux-amd64: sha256:67c983ee8a6bbce73d39a186e633c5fe4f8a70e62171ac3bd92a9c1b2c601670
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-arm64.tar.gz
+      linux-arm64: sha256:c9dfdf9ebc353a0027c88622206a5e90ee6f0e78cfabf1a9ef4dc575298fd555
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-mips64le.tar.gz
+      linux-mips64le: sha256:64ab04ae708b09ef545246567bec7507ffca44079fb1bba2f5c2a156c1b35978
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-ppc64le.tar.gz
+      linux-ppc64le: sha256:a4d88e35f9b783803a57afcba18a432455cf8d39ceda96657fff95c09f0da35d
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-s390x.tar.gz
+      linux-s390x: sha256:76d45dc16c5fa41d01f0dbb57990b100ef8a985b6a2c9b9bf3b7d3e7fe2ad9e3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-386.tar.gz
+      windows-386: sha256:bfa8972241c019d43c94ba457e015f9e3379bc169c2c3c1986f82ccc146c6b2c
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-amd64.tar.gz
+      windows-amd64: sha256:d83d0955008a841a4cb3291bcf78e8e2b897212250b90f75fbd14bdb3bf9a28d
+    critest:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:2e27d74e298eb2a3f509fda68874d7a97a2b61877c72c4f98d3a97c627a7f13c
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:f005741f4fee8e719bcde37cc9f94f794561a73664fff1fd1ce16d27cd743745
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-386.tar.gz
+      linux-386: sha256:adbd349ddf416d3d0c2678c63ce39c3fa62988c5bcbf7c1b01d3e3aaa33562dd
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-amd64.tar.gz
+      linux-amd64: sha256:e39780b83deac72e3d70599a6641f4db7661b63ebe15aa6d9f6d46dde06a4c05
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-arm64.tar.gz
+      linux-arm64: sha256:e0977695017bf12d5fb407fbf7bda2fe852c839e823de58bd0025a67f8d601c0
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-386.tar.gz
+      windows-386: sha256:4099a45ba7920cd119acf49662d616a9c4beef6ad418b2fbca27f5d3bbec1890
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-amd64.tar.gz
+      windows-amd64: sha256:f5b45c0bad5681d4f38d3c4f2a88a7b9724ca7ae9417e3408953f1044e0a23b0
+  '1.38.0':
+    crictl:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:1598ba9051af4934000966e3f62a5d49bad46c4e2fe807f3666a39f796d0550b
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:f334f95e83bbdb5d364ae63037f5061d1a69d397393436a16bc83fe341505652
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-386.tar.gz
+      linux-386: sha256:af6f8e6aa682254ee833a1f881bc8674ad8fc7cb0b82175a93704d64ade4a704
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz
+      linux-amd64: sha256:0c88573bc61e6af0093ccd65297532d22955456a4cdd953454e32eb0c6be40a9
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz
+      linux-arm64: sha256:7466d61c9963da916b51a737e359eec68fc5f02a496bda9114cf39a2ab7b2a30
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-mips64le.tar.gz
+      linux-mips64le: sha256:d1b3fc807188797722ef840cc8f32d7060fd61d7557cdf3bfcdd0ecdc9550be3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-ppc64le.tar.gz
+      linux-ppc64le: sha256:eed0f14a87762ead8c4af10edb12af9a2b755a806ae412bb2c83325c601f50a2
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-s390x.tar.gz
+      linux-s390x: sha256:6a61ebff172f0cda4fd4c163b71987420d2408c8d8d1d1e87f9208771e4b302e
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-386.tar.gz
+      windows-386: sha256:efda9d6e1929c6c845f0e9f41d35e8b2a811737c981038e3d0d8d8e0f513a0eb
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-amd64.tar.gz
+      windows-amd64: sha256:1c2102b14ae8781956f5ee5c662d42d21044e1c4923f19c1ebf301cafae1559c
+    critest:
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-amd64.tar.gz
+      darwin-amd64: sha256:5af87d50e6ff72b8fb5a6d719f6c73947f2326736748286a95378d18e6953716
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-arm64.tar.gz
+      darwin-arm64: sha256:0c710c0e742a5873efa5683cacf575b07e8946f99db952314973d604d9be713d
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-386.tar.gz
+      linux-386: sha256:b1fce51c1e8d712e1d3bc29f476f7737ab01a918927b3d4922c8318a21fdb08f
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-amd64.tar.gz
+      linux-amd64: sha256:eaf9784311d60b94262ece661de47d9c1c4ed02e43a06cea831c994f4199d28c
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-arm64.tar.gz
+      linux-arm64: sha256:162bb7bec63e68c283adf393c03fd3de4b8158de7c4893b30ee00e724becf1c3
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-386.tar.gz
+      windows-386: sha256:edd31c5d6aacff98de9f8ec5b82a9f88276dd4285b5517413c64fb5c8274bce1
+      # https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz
+      windows-amd64: sha256:c5b1fbdc12d0f823010874b54d2bfa01422b9234a62c190cbd363c24a7b69fb7
